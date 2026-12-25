@@ -5,11 +5,12 @@
   "license": "MIT",
   "scripts": {
     "dev": "vite --host",
-    "build": "vite build && esbuild server/index.ts --platform=node --packages=external --bundle --format=esm --outdir=dist",
-    "build:web": "vite build",
+    "build": "pnpm run build:web && esbuild server/index.ts --platform=node --packages=external --bundle --format=esm --outdir=dist",
+    "build:web": "vite build && vite build --ssr src/entry-server.tsx --outDir ../dist/server --emptyOutDir && node scripts/prerender.mjs",
     "start": "NODE_ENV=production node dist/index.js",
     "preview": "vite preview --host",
     "check": "tsc --noEmit",
+    "test": "vitest run",
     "format": "prettier --write ."
   },
   "dependencies": {
