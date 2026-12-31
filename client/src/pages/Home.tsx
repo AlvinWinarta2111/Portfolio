@@ -42,7 +42,7 @@ type Project = {
   featured?: boolean;
 };
 
-const imageWidths = (name: string) => (["predictive", "monitoring", "availability", "vein"].includes(name) ? [640, 1100, 1600] : [480, 940]);
+const imageWidths = (name: string) => (["ems", "predictive", "monitoring", "availability", "vein"].includes(name) ? [640, 1100, 1600] : [480, 940]);
 
 const projects: Project[] = [
   {
@@ -64,8 +64,26 @@ const projects: Project[] = [
     featured: true,
   },
   {
-    id: "putty-line",
+    id: "expense-monitoring",
     number: "02",
+    title: "Expense Monitoring System",
+    shortTitle: "Expense Monitoring",
+    company: "Personal Project",
+    role: "Designer & Builder",
+    year: "2026",
+    month: "DECEMBER 2026",
+    description:
+      "A phone-first money tracker that reads receipts and food-delivery orders, splits bills with friends, and checks its own maths.",
+    outcome:
+      "A screenshot of an order becomes an itemised entry, with every fee and discount checked against the total paid. Text recognition runs on the app’s own server, so no bill goes to an outside AI service. I set out what it had to do and built it with AI coding tools.",
+    tags: ["Web app", "Text recognition", "Data systems"],
+    image: "ems",
+    link: "https://drive.google.com/drive/folders/1XHbz5srS6fflVZ3MyB6ZfBWnrCV_MG4c?usp=sharing",
+    featured: true,
+  },
+  {
+    id: "putty-line",
+    number: "03",
     title: "Putty Line Commissioning",
     shortTitle: "Putty Line",
     company: "Sampoerna Kayoe",
@@ -83,7 +101,7 @@ const projects: Project[] = [
   },
   {
     id: "plytranslate",
-    number: "03",
+    number: "04",
     title: "PlyTranslate",
     shortTitle: "PlyTranslate",
     company: "Sampoerna Kayoe",
@@ -100,7 +118,7 @@ const projects: Project[] = [
   },
   {
     id: "predictive-maintenance",
-    number: "04",
+    number: "05",
     title: "Predictive Maintenance System",
     shortTitle: "Predictive Maintenance",
     company: "PT Hitachi Construction Machinery Indonesia",
@@ -117,7 +135,7 @@ const projects: Project[] = [
   },
   {
     id: "maintenance-monitoring",
-    number: "05",
+    number: "06",
     title: "Maintenance Monitoring System",
     shortTitle: "Maintenance Monitoring",
     company: "PT Hitachi Construction Machinery Indonesia",
@@ -134,7 +152,7 @@ const projects: Project[] = [
   },
   {
     id: "physical-availability",
-    number: "06",
+    number: "07",
     title: "Physical Availability Online Dashboard",
     shortTitle: "Physical Availability",
     company: "AlamTri Resources Indonesia",
@@ -149,10 +167,11 @@ const projects: Project[] = [
     image: "availability",
     link: "https://dummy-dashboard.streamlit.app/",
     linkLabel: "Open the demo with dummy data",
+    featured: true,
   },
   {
     id: "vein-finder",
-    number: "07",
+    number: "08",
     title: "Laser Guided Vein Finder",
     shortTitle: "Laser Vein Finder",
     company: "Badan Riset & Inovasi Nasional — Pusat Riset Elektronika",
@@ -170,7 +189,7 @@ const projects: Project[] = [
   },
   {
     id: "golf-collector",
-    number: "08",
+    number: "09",
     title: "Automatic Golf Ball Collector",
     shortTitle: "Golf Ball Collector",
     company: "BINUS ASO School of Engineering",
@@ -187,7 +206,7 @@ const projects: Project[] = [
   },
   {
     id: "iot-electric-vehicle",
-    number: "09",
+    number: "10",
     title: "IoT Feature Control on Electric Vehicle",
     shortTitle: "EV Feature Control",
     company: "BINUS ASO School of Engineering",
@@ -204,7 +223,7 @@ const projects: Project[] = [
   },
   {
     id: "retrovive",
-    number: "10",
+    number: "11",
     title: "Retrovive",
     shortTitle: "Retrovive",
     company: "BINUS ASO School of Engineering",
@@ -221,7 +240,7 @@ const projects: Project[] = [
   },
   {
     id: "database-security",
-    number: "11",
+    number: "12",
     title: "Database Cyber Security Simulation",
     shortTitle: "Cyber Security Simulation",
     company: "BINUS ASO School of Engineering",
@@ -238,7 +257,7 @@ const projects: Project[] = [
   },
   {
     id: "smart-garden",
-    number: "12",
+    number: "13",
     title: "Smart Garden System",
     shortTitle: "Smart Garden",
     company: "BINUS ASO School of Engineering",
@@ -255,7 +274,7 @@ const projects: Project[] = [
   },
   {
     id: "smart-aquarium",
-    number: "13",
+    number: "14",
     title: "Smart Aquarium Cleaner",
     shortTitle: "Smart Aquarium",
     company: "BINUS ASO School of Engineering",
@@ -425,7 +444,7 @@ export default function Home() {
               <p className="kicker">A FIELD GUIDE TO</p>
               <h2>Projects with<br /><em>consequence.</em></h2>
             </div>
-            <p className="work__lede">Four years of curiosity compressed into thirteen systems. Each project begins with a physical problem and ends with a more useful signal.</p>
+            <p className="work__lede">Four years of curiosity compressed into fourteen systems. Each project begins with a physical problem and ends with a more useful signal.</p>
           </div>
           <div className="featured-grid">
             {projects.filter((project) => project.featured).map((project) => <ProjectCard key={project.id} project={project} onOpen={openProject} />)}

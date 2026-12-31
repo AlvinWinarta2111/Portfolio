@@ -12,7 +12,7 @@ Live at https://portfolioalvinwinarta.vercel.app/. Vercel builds and publishes e
 | Project pictures | `client/public/img`, in WebP: 640, 1100 and 1600 px wide for the large ones, 480 and 940 px for the small ones |
 | Page title, description, link preview | `client/index.html` and `client/public/og.jpg` (1200 x 630) |
 
-A new project goes at the top of the list. The radar, the counters and the filters follow by themselves; the numbers "01", "02" and the words "thirteen systems" are typed by hand.
+A new project goes at the top of the list. The radar, the counters and the filters follow by themselves; the numbers "01", "02" and the words "fourteen systems" are typed by hand.
 
 This repository is public, so leave out prices, vendor names, plant figures and names of colleagues.
 
